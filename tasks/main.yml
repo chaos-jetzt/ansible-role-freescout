@@ -1,7 +1,7 @@
 ---
 - name: Download freescout
-  include: download.yml
+  include_tasks: download.yml
 
 - name: configure freescout
-  include: configure.yml
+  include_tasks: configure.yml
   when: freescout_configure
